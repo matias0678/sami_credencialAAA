@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">Sami Credencial</string>
+
+    <!-- Textos de login -->
+    <string name="usuario_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+</resources>

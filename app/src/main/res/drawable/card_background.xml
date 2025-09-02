@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Color de fondo -->
+<!--    <solid android:color="#4CAF50"/> &lt;!&ndash; verde material &ndash;&gt;-->
+
+<!--    &lt;!&ndash; Bordes redondeados &ndash;&gt;-->
+<!--    <corners android:radius="12dp"/>-->
+
+<!--    &lt;!&ndash; Sombra/borde opcional &ndash;&gt;-->
+<!--    <stroke-->
+<!--        android:width="2dp"-->
+<!--        android:color="#388E3C"/>-->
+
+<!--    &lt;!&ndash; Padding interno opcional &ndash;&gt;-->
+<!--    <padding-->
+<!--        android:left="8dp"-->
+<!--        android:top="8dp"-->
+<!--        android:right="8dp"-->
+<!--        android:bottom="8dp"/>-->
+</shape>
